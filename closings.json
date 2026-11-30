@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-27T13:17-06:00",
+  "asOf": "2026-11-30T08:28-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -24,6 +24,12 @@
       "address": "2590 Bering, Houston",
       "price": "$210,000",
       "expectedClose": "12/17",
+      "status": "Pending"
+    },
+    {
+      "address": "33 CLARA BARTON LANE, GALVESTON",
+      "price": "$310,000",
+      "expectedClose": "12/07",
       "status": "Pending"
     },
     {
@@ -123,6 +129,12 @@
       "status": "Pending"
     },
     {
+      "address": "3229 Calm Prairie Lane, League City (NH)",
+      "price": "$513,450",
+      "expectedClose": "12/31",
+      "status": "Pending"
+    },
+    {
       "address": "3 S ERIK DRIVE, ANGLETON",
       "price": "$243,000",
       "expectedClose": "12/4",
@@ -143,7 +155,7 @@
     {
       "address": "3905 Spring Circle Drive W, Pearland",
       "price": "$335,000",
-      "expectedClose": "12/18",
+      "expectedClose": "12/11",
       "status": "Pending"
     },
     {
