@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T08:19-06:00",
+  "asOf": "2026-12-01T13:19-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -99,12 +99,6 @@
       "status": "Pending"
     },
     {
-      "address": "1115 25th Avenue N, Texas City",
-      "price": "$256,000",
-      "expectedClose": "11/23",
-      "status": "Pending"
-    },
-    {
       "address": "7006 Texas Wrangler Drive, League City (NH)",
       "price": "$439,990",
       "expectedClose": "1/14",
@@ -113,7 +107,7 @@
     {
       "address": "7408 Luce Del Porto Way, Texas City (NH)",
       "price": "$232,995",
-      "expectedClose": "11/30",
+      "expectedClose": "Extended",
       "status": "Pending"
     },
     {
