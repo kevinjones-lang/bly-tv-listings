@@ -1,11 +1,17 @@
 {
-  "asOf": "2026-11-30T13:22-06:00",
+  "asOf": "2026-12-01T08:19-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
       "address": "920 Bruce Ave, League City",
       "price": "$45,000",
       "expectedClose": "extended",
+      "status": "Pending"
+    },
+    {
+      "address": "2211 Greenthread, League City",
+      "price": "$375,000",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {
@@ -47,12 +53,6 @@
     {
       "address": "9607 HABITAT STREET, HOUSTON",
       "price": "$243,000",
-      "expectedClose": "11/30",
-      "status": "Pending"
-    },
-    {
-      "address": "5505 Hardy Street, Houston (Lot)",
-      "price": "$110,000",
       "expectedClose": "11/30",
       "status": "Pending"
     },
@@ -132,6 +132,12 @@
       "address": "3229 Calm Prairie Lane, League City (NH)",
       "price": "$513,450",
       "expectedClose": "12/31",
+      "status": "Pending"
+    },
+    {
+      "address": "10011 SHELL ROCK ROAD, LA PORTE",
+      "price": "$270,000",
+      "expectedClose": "12/30",
       "status": "Pending"
     },
     {
