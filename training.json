@@ -1,24 +1,8 @@
 {
-  "asOf": "2026-12-02T08:24-06:00",
+  "asOf": "2026-12-02T13:22-06:00",
   "calendar": "Bly Team Training",
   "days": 30,
   "events": [
-    {
-      "title": "From Contract to Keys: Buyer Contract-to-Close, Step by Step",
-      "start": "2026-12-02T09:15:00-06:00",
-      "end": "2026-12-02T11:00:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Taught by: Kevin Jones In person only. No Zoom. Who: All Bly agents. No sign-up, just show up. What you'll walk away…"
-    },
-    {
-      "title": "TF - Gate Keepers Call",
-      "start": "2026-12-02T11:00:00-06:00",
-      "end": "2026-12-02T12:00:00-06:00",
-      "allDay": false,
-      "where": "",
-      "detail": ""
-    },
     {
       "title": "Agents' Contracts Q&A",
       "start": "2026-12-03T09:00:00-06:00",
@@ -394,6 +378,22 @@
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Agents' Contracts Q&A",
+      "start": "2027-01-01T09:00:00-06:00",
+      "end": "2027-01-01T09:30:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-01T09:00:00-06:00",
+      "end": "2027-01-01T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     }
   ]
 }
