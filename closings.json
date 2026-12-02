@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T13:19-06:00",
+  "asOf": "2026-12-02T08:24-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -57,6 +57,12 @@
       "status": "Pending"
     },
     {
+      "address": "25234 Morgan Cemetery Road, Cleveland",
+      "price": "$105,000",
+      "expectedClose": "12/21",
+      "status": "Pending"
+    },
+    {
       "address": "312 Thistlewood Court, League City",
       "price": "$290,000",
       "expectedClose": "12/18",
@@ -96,6 +102,12 @@
       "address": "19730 TERRACE CLIFF COURT, RICHMOND",
       "price": "$390,000",
       "expectedClose": "12/17",
+      "status": "Pending"
+    },
+    {
+      "address": "2412 PINEY WOODS DRIVE, PEARLAND",
+      "price": "$390,000",
+      "expectedClose": "12/21",
       "status": "Pending"
     },
     {
@@ -156,18 +168,6 @@
       "address": "3905 Spring Circle Drive W, Pearland",
       "price": "$335,000",
       "expectedClose": "12/11",
-      "status": "Pending"
-    },
-    {
-      "address": "16614 Hamill Drive, Rosharon (Lot)",
-      "price": "$149,000",
-      "expectedClose": "12/10",
-      "status": "Pending"
-    },
-    {
-      "address": "4526 Selwyn Road, Richmond",
-      "price": "$410,000",
-      "expectedClose": "11/30",
       "status": "Pending"
     },
     {

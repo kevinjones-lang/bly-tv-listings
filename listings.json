@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T13:19-06:00",
+  "asOf": "2026-12-02T08:25-06:00",
   "source": "Closings Board sheet, Listings tab",
   "leaseAsOf": null,
   "leaseSource": null,
@@ -42,7 +42,7 @@
       "id": "3056-arbor-ranch-court-league-city",
       "street": "3056 Arbor Ranch Court",
       "city": "League City",
-      "price": "$330,000",
+      "price": "$324,999",
       "status": "Active",
       "type": "",
       "beds": 4,
@@ -394,23 +394,6 @@
       "photoSource": null,
       "photo": null,
       "agent": "Terry"
-    },
-    {
-      "id": "25234-morgan-cemetery-road-cleveland",
-      "street": "25234 Morgan Cemetery Road",
-      "city": "Cleveland",
-      "price": "$105,000",
-      "status": "Active",
-      "type": "",
-      "beds": 2,
-      "fullBaths": 1,
-      "halfBaths": null,
-      "sqft": 1008,
-      "lot": null,
-      "url": "",
-      "photoSource": null,
-      "photo": null,
-      "agent": "Annie"
     },
     {
       "id": "2336-fairwind-road-houston",
