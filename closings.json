@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T13:22-06:00",
+  "asOf": "2026-12-03T08:20-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -42,12 +42,6 @@
       "address": "2539 Bedrock Lane, Missouri City",
       "price": "$284,990",
       "expectedClose": "12/17",
-      "status": "Pending"
-    },
-    {
-      "address": "111 Jamestown Avenue, Clute",
-      "price": "$265,000",
-      "expectedClose": "12/4",
       "status": "Pending"
     },
     {
@@ -162,6 +156,12 @@
       "address": "3905 Spring Circle Drive W, Pearland",
       "price": "$335,000",
       "expectedClose": "12/11",
+      "status": "Pending"
+    },
+    {
+      "address": "10826 Poolman Place, Richmond",
+      "price": "$530,000",
+      "expectedClose": "12/31",
       "status": "Pending"
     },
     {

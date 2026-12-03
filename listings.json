@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T13:22-06:00",
+  "asOf": "2026-12-03T08:20-06:00",
   "source": "Closings Board sheet, Listings tab",
   "leaseAsOf": null,
   "leaseSource": null,
@@ -348,7 +348,7 @@
       "id": "4907-autumn-hills-trail-pearland",
       "street": "4907 Autumn Hills Trail",
       "city": "Pearland",
-      "price": "$375,000",
+      "price": "$370,000",
       "status": "Active",
       "type": "",
       "beds": 3,
