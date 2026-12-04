@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T13:19-06:00",
+  "asOf": "2026-12-04T08:20-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -143,7 +143,7 @@
     {
       "address": "2133 Greenlee Lane, Dickinson",
       "price": "$215,000",
-      "expectedClose": "12/4",
+      "expectedClose": "12/7",
       "status": "Pending"
     },
     {
