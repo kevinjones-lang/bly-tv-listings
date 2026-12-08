@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T08:18-06:00",
+  "asOf": "2026-12-08T13:25-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -60,6 +60,12 @@
       "address": "312 Thistlewood Court, League City",
       "price": "$290,000",
       "expectedClose": "12/18",
+      "status": "Pending"
+    },
+    {
+      "address": "7600 Emmett F Lowry Expressway #806, Texas City",
+      "price": "$108,000",
+      "expectedClose": "12/22",
       "status": "Pending"
     },
     {
