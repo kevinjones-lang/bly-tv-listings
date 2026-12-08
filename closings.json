@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T13:21-06:00",
+  "asOf": "2026-12-08T08:18-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -35,7 +35,7 @@
     {
       "address": "33 CLARA BARTON LANE, GALVESTON",
       "price": "$310,000",
-      "expectedClose": "12/07",
+      "expectedClose": "12/15",
       "status": "Pending"
     },
     {
@@ -83,7 +83,7 @@
     {
       "address": "7411 Luce Del Porto Way, Texas City (NH)",
       "price": "$252,995",
-      "expectedClose": "12/4",
+      "expectedClose": "12/18",
       "status": "Pending"
     },
     {
@@ -113,7 +113,7 @@
     {
       "address": "7408 Luce Del Porto Way, Texas City (NH)",
       "price": "$232,995",
-      "expectedClose": "Extended",
+      "expectedClose": "12/18",
       "status": "Pending"
     },
     {
@@ -149,7 +149,7 @@
     {
       "address": "2133 Greenlee Lane, Dickinson",
       "price": "$215,000",
-      "expectedClose": "12/7",
+      "expectedClose": "12/8",
       "status": "Pending"
     },
     {
@@ -180,6 +180,12 @@
       "address": "1719 STONE STREET, BEDIAS",
       "price": "$90,000",
       "expectedClose": "12/22",
+      "status": "Pending"
+    },
+    {
+      "address": "115 BAY STREET N, TEXAS CITY",
+      "price": "$60,000",
+      "expectedClose": "12/27",
       "status": "Pending"
     }
   ]
