@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09T08:25-06:00",
+  "asOf": "2026-12-09T13:16-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -150,12 +150,6 @@
       "address": "3 S ERIK DRIVE, ANGLETON",
       "price": "$243,000",
       "expectedClose": "12/11",
-      "status": "Pending"
-    },
-    {
-      "address": "2133 Greenlee Lane, Dickinson",
-      "price": "$215,000",
-      "expectedClose": "12/8",
       "status": "Pending"
     },
     {
