@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T08:22-06:00",
+  "asOf": "2026-12-10T13:22-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -105,12 +105,6 @@
       "status": "Pending"
     },
     {
-      "address": "2412 PINEY WOODS DRIVE, PEARLAND",
-      "price": "$390,000",
-      "expectedClose": "12/21",
-      "status": "Pending"
-    },
-    {
       "address": "7006 Texas Wrangler Drive, League City (NH)",
       "price": "$439,990",
       "expectedClose": "1/14",
@@ -150,6 +144,12 @@
       "address": "3 S ERIK DRIVE, ANGLETON",
       "price": "$243,000",
       "expectedClose": "12/11",
+      "status": "Pending"
+    },
+    {
+      "address": "3535 Nasa Rd 1 #59, Seabrook",
+      "price": "$72,000",
+      "expectedClose": "12/23",
       "status": "Pending"
     },
     {

@@ -1,9 +1,25 @@
 {
-  "asOf": "2026-12-10T08:21-06:00",
+  "asOf": "2026-12-10T13:22-06:00",
   "source": "https://www.har.com/deborah-bly/listings_bly",
   "leaseAsOf": null,
   "leaseSource": null,
   "listings": [
+    {
+      "id": "11474999",
+      "street": "205 Del Monte Dr",
+      "city": "Friendswood, TX 77546",
+      "price": "$699,990",
+      "status": "Under Contract - OP",
+      "type": "Single-Family",
+      "beds": 4,
+      "fullBaths": 4,
+      "halfBaths": 4,
+      "sqft": 4034,
+      "lot": null,
+      "url": "https://www.har.com/homedetail/205-del-monte-dr-friendswood-tx-77546/2601815",
+      "photoSource": "https://mediahar.harstatic.com/829207637/lr/829217917.jpeg",
+      "photo": "img/listings/11474999.jpg"
+    },
     {
       "id": "11464648",
       "street": "1928 Purswell Rd",
@@ -101,22 +117,6 @@
       "photo": "img/listings/11401944.jpg"
     },
     {
-      "id": "11375134",
-      "street": "4406 Anthony Court Ln",
-      "city": "Seabrook, TX 77586",
-      "price": "$599,890",
-      "status": "Active",
-      "type": "Single-Family",
-      "beds": 4,
-      "fullBaths": 3,
-      "halfBaths": 1,
-      "sqft": 2402,
-      "lot": null,
-      "url": "https://www.har.com/homedetail/4406-anthony-court-ln-seabrook-tx-77586/16601078",
-      "photoSource": "https://mediahar.harstatic.com/820293113/lr/820319120.jpeg",
-      "photo": "img/listings/11375134.jpg"
-    },
-    {
       "id": "11388179",
       "street": "21155 Armstrong County Dr",
       "city": "Cypress, TX 77433",
@@ -131,6 +131,22 @@
       "url": "https://www.har.com/homedetail/21155-armstrong-county-dr-cypress-tx-77433/17075284",
       "photoSource": "https://mediahar.harstatic.com/822174634/lr/822179200.jpeg",
       "photo": "img/listings/11388179.jpg"
+    },
+    {
+      "id": "11375134",
+      "street": "4406 Anthony Court Ln",
+      "city": "Seabrook, TX 77586",
+      "price": "$599,890",
+      "status": "Active",
+      "type": "Single-Family",
+      "beds": 4,
+      "fullBaths": 3,
+      "halfBaths": 1,
+      "sqft": 2402,
+      "lot": null,
+      "url": "https://www.har.com/homedetail/4406-anthony-court-ln-seabrook-tx-77586/16601078",
+      "photoSource": "https://mediahar.harstatic.com/820293113/lr/820319120.jpeg",
+      "photo": "img/listings/11375134.jpg"
     },
     {
       "id": "11375132",
@@ -547,22 +563,6 @@
       "url": "https://www.har.com/homedetail/2336-fairwind-rd-houston-tx-77062/3559195",
       "photoSource": "https://mediahar.harstatic.com/800812942/lr/804291908.jpeg",
       "photo": "img/listings/11211155.jpg"
-    },
-    {
-      "id": "11209793",
-      "street": "16614 Hamill Dr",
-      "city": "Rosharon, TX 77583",
-      "price": "$158,000",
-      "status": "Active",
-      "type": "Lots",
-      "beds": null,
-      "fullBaths": null,
-      "halfBaths": null,
-      "sqft": null,
-      "lot": "87120 Acres",
-      "url": "https://www.har.com/homedetail/16614-hamill-dr-rosharon-tx-77583/844986",
-      "photoSource": "https://mediahar.harstatic.com/804146570/lr/806699831.jpeg",
-      "photo": "img/listings/11209793.jpg"
     },
     {
       "id": "11204391",

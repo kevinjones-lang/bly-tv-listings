@@ -1,32 +1,8 @@
 {
-  "asOf": "2026-12-10T08:21-06:00",
+  "asOf": "2026-12-10T13:23-06:00",
   "calendar": "Bly Team Training",
   "days": 30,
   "events": [
-    {
-      "title": "Agents' Contracts Q&A",
-      "start": "2026-12-10T09:00:00-06:00",
-      "end": "2026-12-10T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
-    {
-      "title": "Ylopo Mastermind: Ylopo AI Radar",
-      "start": "2026-12-10T10:00:00-06:00",
-      "end": "2026-12-10T11:00:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
-    {
-      "title": "Bly team Training Battr/Sisu",
-      "start": "2026-12-10T10:00:00-06:00",
-      "end": "2026-12-10T10:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
     {
       "title": "Agents' Contracts Q&A",
       "start": "2026-12-11T09:00:00-06:00",
