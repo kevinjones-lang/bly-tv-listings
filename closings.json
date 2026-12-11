@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T13:22-06:00",
+  "asOf": "2026-12-11T08:22-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -15,6 +15,12 @@
       "status": "Pending"
     },
     {
+      "address": "211 PERKINS AVENUE, LEAGUE CITY",
+      "price": "$99,375",
+      "expectedClose": "12/30",
+      "status": "Pending"
+    },
+    {
       "address": "1904 Amy Drive, Baytown",
       "price": "$160,000",
       "expectedClose": "extended",
@@ -23,7 +29,7 @@
     {
       "address": "12823 Sandy Hook Drive, Houston",
       "price": "$207,000",
-      "expectedClose": "12/04",
+      "expectedClose": "12/18",
       "status": "Pending"
     },
     {
@@ -102,6 +108,12 @@
       "address": "19730 TERRACE CLIFF COURT, RICHMOND",
       "price": "$390,000",
       "expectedClose": "12/17",
+      "status": "Pending"
+    },
+    {
+      "address": "2412 PINEY WOODS DRIVE, PEARLAND",
+      "price": "$390,000",
+      "expectedClose": "12/21",
       "status": "Pending"
     },
     {
