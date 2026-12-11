@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T08:22-06:00",
+  "asOf": "2026-12-11T13:20-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -114,6 +114,12 @@
       "address": "2412 PINEY WOODS DRIVE, PEARLAND",
       "price": "$390,000",
       "expectedClose": "12/21",
+      "status": "Pending"
+    },
+    {
+      "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
+      "price": "$675,000",
+      "expectedClose": "01/08/2027",
       "status": "Pending"
     },
     {
