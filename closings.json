@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14T08:32-06:00",
+  "asOf": "2026-12-14T13:19-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -108,12 +108,6 @@
       "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
       "price": "$675,000",
       "expectedClose": "1/5",
-      "status": "Pending"
-    },
-    {
-      "address": "202 Meadowlawn Street, Shoreacres",
-      "price": "$395,000",
-      "expectedClose": "1/13",
       "status": "Pending"
     },
     {
