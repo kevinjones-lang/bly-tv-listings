@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T13:20-06:00",
+  "asOf": "2026-12-14T08:32-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -75,12 +75,6 @@
       "status": "Pending"
     },
     {
-      "address": "11414 Kirkwyn Dr, Houston",
-      "price": "$141,000",
-      "expectedClose": "12/11",
-      "status": "Pending"
-    },
-    {
       "address": "1749 Stargrass Lane, Alvin ( NH)",
       "price": "$328,990",
       "expectedClose": "12/31",
@@ -111,15 +105,21 @@
       "status": "Pending"
     },
     {
-      "address": "2412 PINEY WOODS DRIVE, PEARLAND",
-      "price": "$390,000",
-      "expectedClose": "12/21",
+      "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
+      "price": "$675,000",
+      "expectedClose": "1/5",
       "status": "Pending"
     },
     {
-      "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
-      "price": "$675,000",
-      "expectedClose": "01/08/2027",
+      "address": "202 Meadowlawn Street, Shoreacres",
+      "price": "$395,000",
+      "expectedClose": "1/13",
+      "status": "Pending"
+    },
+    {
+      "address": "2412 PINEY WOODS DRIVE, PEARLAND",
+      "price": "$390,000",
+      "expectedClose": "12/21",
       "status": "Pending"
     },
     {
@@ -141,12 +141,6 @@
       "status": "Pending"
     },
     {
-      "address": "6129 Creekside Lane, League City",
-      "price": "$227,000",
-      "expectedClose": "12/10",
-      "status": "Pending"
-    },
-    {
       "address": "3229 Calm Prairie Lane, League City (NH)",
       "price": "$513,450",
       "expectedClose": "12/31",
@@ -161,7 +155,7 @@
     {
       "address": "3 S ERIK DRIVE, ANGLETON",
       "price": "$243,000",
-      "expectedClose": "12/11",
+      "expectedClose": "12/29",
       "status": "Pending"
     },
     {
@@ -179,7 +173,7 @@
     {
       "address": "3905 Spring Circle Drive W, Pearland",
       "price": "$335,000",
-      "expectedClose": "12/11",
+      "expectedClose": "12/16",
       "status": "Pending"
     },
     {
@@ -189,9 +183,9 @@
       "status": "Pending"
     },
     {
-      "address": "4838 Roaring Springs Road, Pasadena",
-      "price": "$350,000",
-      "expectedClose": "12/14",
+      "address": "4907 Autumn Hills Trail, Pearland",
+      "price": "$370,000",
+      "expectedClose": "1/5",
       "status": "Pending"
     },
     {
