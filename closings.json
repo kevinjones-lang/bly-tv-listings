@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15T08:28-06:00",
+  "asOf": "2026-12-15T13:23-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -83,7 +83,7 @@
     {
       "address": "222 ASHLEY WAY, ALVIN",
       "price": "$283,000",
-      "expectedClose": "12/17",
+      "expectedClose": "12/30",
       "status": "Pending"
     },
     {
@@ -108,6 +108,12 @@
       "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
       "price": "$675,000",
       "expectedClose": "1/5",
+      "status": "Pending"
+    },
+    {
+      "address": "202 Meadowlawn Street, Shoreacres",
+      "price": "$395,000",
+      "expectedClose": "1/13",
       "status": "Pending"
     },
     {
@@ -155,7 +161,7 @@
     {
       "address": "3535 Nasa Rd 1 #59, Seabrook",
       "price": "$72,000",
-      "expectedClose": "12/23",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {
@@ -180,6 +186,12 @@
       "address": "4907 Autumn Hills Trail, Pearland",
       "price": "$370,000",
       "expectedClose": "1/5",
+      "status": "Pending"
+    },
+    {
+      "address": "2316 Acacia Street, League City",
+      "price": "$295,000",
+      "expectedClose": "1/11",
       "status": "Pending"
     },
     {
