@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14T13:19-06:00",
+  "asOf": "2026-12-15T08:28-06:00",
   "source": "Closings Board sheet, Listings tab",
   "leaseAsOf": null,
   "leaseSource": null,
@@ -428,23 +428,6 @@
       "photoSource": null,
       "photo": null,
       "agent": "Lindsey"
-    },
-    {
-      "id": "10112-hermann-trace-texas-city",
-      "street": "10112 Hermann Trace",
-      "city": "Texas City",
-      "price": "$355,000",
-      "status": "Active",
-      "type": "",
-      "beds": 4,
-      "fullBaths": 2,
-      "halfBaths": 1,
-      "sqft": 2629,
-      "lot": null,
-      "url": "",
-      "photoSource": null,
-      "photo": null,
-      "agent": "Stephen"
     },
     {
       "id": "16610-jolly-roger-road-jamaica-beach",

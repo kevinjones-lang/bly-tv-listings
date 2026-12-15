@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14T13:19-06:00",
+  "asOf": "2026-12-15T08:28-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -23,7 +23,7 @@
     {
       "address": "1904 Amy Drive, Baytown",
       "price": "$160,000",
-      "expectedClose": "extended",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {
@@ -148,7 +148,7 @@
     },
     {
       "address": "3 S ERIK DRIVE, ANGLETON",
-      "price": "$243,000",
+      "price": "$249,500",
       "expectedClose": "12/29",
       "status": "Pending"
     },
