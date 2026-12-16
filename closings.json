@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16T08:32-06:00",
+  "asOf": "2026-12-16T13:26-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -36,12 +36,6 @@
       "address": "2590 Bering, Houston",
       "price": "$210,000",
       "expectedClose": "12/17",
-      "status": "Pending"
-    },
-    {
-      "address": "33 CLARA BARTON LANE, GALVESTON",
-      "price": "$310,000",
-      "expectedClose": "12/15",
       "status": "Pending"
     },
     {
@@ -111,12 +105,6 @@
       "status": "Pending"
     },
     {
-      "address": "202 Meadowlawn Street, Shoreacres",
-      "price": "$395,000",
-      "expectedClose": "1/13",
-      "status": "Pending"
-    },
-    {
       "address": "2412 PINEY WOODS DRIVE, PEARLAND",
       "price": "$390,000",
       "expectedClose": "12/21",
@@ -173,7 +161,7 @@
     {
       "address": "3905 Spring Circle Drive W, Pearland",
       "price": "$335,000",
-      "expectedClose": "12/16",
+      "expectedClose": "12/18",
       "status": "Pending"
     },
     {

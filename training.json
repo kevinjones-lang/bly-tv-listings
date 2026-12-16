@@ -1,24 +1,8 @@
 {
-  "asOf": "2026-12-16T08:29-06:00",
+  "asOf": "2026-12-16T13:21-06:00",
   "calendar": "Bly Team Training",
   "days": 30,
   "events": [
-    {
-      "title": "SBAR Networking Breakfast (replaces Wednesday Training)",
-      "start": "2026-12-16T08:30:00-06:00",
-      "end": "2026-12-16T10:30:00-06:00",
-      "allDay": false,
-      "where": "HAR.com",
-      "detail": "South Bay Area REALTOR Networking Breakfast (HAR). Replaces this week's Wednesday New Agent Training. 8:30 AM…"
-    },
-    {
-      "title": "Ylopo: Inner Circle",
-      "start": "2026-12-16T11:00:00-06:00",
-      "end": "2026-12-16T12:00:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Ylopo live session for all Ylopo users, with peer-driven talk on what's working in real estate now. Ylopo hasn't posted…"
-    },
     {
       "title": "Agents' Contracts Q&A",
       "start": "2026-12-17T09:00:00-06:00",
@@ -52,14 +36,6 @@
       "detail": "Ylopo live training for license holders and account admins. Register: Schedule"
     },
     {
-      "title": "Agents' Contracts Q&A",
-      "start": "2026-12-18T09:00:00-06:00",
-      "end": "2026-12-18T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
-    {
       "title": "Weekly Marketing Department Meeting",
       "start": "2026-12-18T09:00:00-06:00",
       "end": "2026-12-18T09:45:00-06:00",
@@ -68,17 +44,9 @@
       "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     },
     {
-      "title": "eXp Training Calendar",
-      "start": "2026-12-21T08:30:00-06:00",
-      "end": "2026-12-21T09:30:00-06:00",
-      "allDay": false,
-      "where": "Google Meet",
-      "detail": "Do you have an extra time? Check out these eXp Trainings about systems and processes on this calendar link: Join with…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
-      "start": "2026-12-21T09:00:00-06:00",
-      "end": "2026-12-21T09:30:00-06:00",
+      "start": "2026-12-18T09:00:00-06:00",
+      "end": "2026-12-18T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
@@ -89,22 +57,6 @@
       "end": "2026-12-21T14:00:00-06:00",
       "allDay": false,
       "where": "Zoom",
-      "detail": ""
-    },
-    {
-      "title": "eXp Broker Meetings",
-      "start": "2026-12-22T09:00:00-06:00",
-      "end": "2026-12-22T10:00:00-06:00",
-      "allDay": false,
-      "where": "eXp World",
-      "detail": ""
-    },
-    {
-      "title": "Tuesday Team Meeting - FIRM",
-      "start": "2026-12-22T09:15:00-06:00",
-      "end": "2026-12-22T11:00:00-06:00",
-      "allDay": false,
-      "where": "In office",
       "detail": ""
     },
     {
@@ -132,14 +84,6 @@
       "detail": "Ylopo live training for all Ylopo users. Register: Schedule"
     },
     {
-      "title": "New Agent Training/Role Playing/Flex",
-      "start": "2026-12-23T09:15:00-06:00",
-      "end": "2026-12-23T11:00:00-06:00",
-      "allDay": false,
-      "where": "",
-      "detail": ""
-    },
-    {
       "title": "Ylopo: Inner Circle",
       "start": "2026-12-23T11:00:00-06:00",
       "end": "2026-12-23T12:00:00-06:00",
@@ -148,20 +92,20 @@
       "detail": "Ylopo live session for all Ylopo users, with peer-driven talk on what's working in real estate now. Ylopo hasn't posted…"
     },
     {
-      "title": "Agents' Contracts Q&A",
-      "start": "2026-12-25T09:00:00-06:00",
-      "end": "2026-12-25T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
-    {
       "title": "Weekly Marketing Department Meeting",
       "start": "2026-12-25T09:00:00-06:00",
       "end": "2026-12-25T09:45:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
+    },
+    {
+      "title": "Agents' Contracts Q&A",
+      "start": "2026-12-25T09:00:00-06:00",
+      "end": "2026-12-25T09:30:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": ""
     },
     {
       "title": "eXp Training Calendar",
@@ -260,20 +204,20 @@
       "detail": ""
     },
     {
-      "title": "Agents' Contracts Q&A",
-      "start": "2027-01-01T09:00:00-06:00",
-      "end": "2027-01-01T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
-    {
       "title": "Weekly Marketing Department Meeting",
       "start": "2027-01-01T09:00:00-06:00",
       "end": "2027-01-01T09:45:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
+    },
+    {
+      "title": "Agents' Contracts Q&A",
+      "start": "2027-01-01T09:00:00-06:00",
+      "end": "2027-01-01T09:30:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": ""
     },
     {
       "title": "eXp Training Calendar",
@@ -364,20 +308,20 @@
       "detail": ""
     },
     {
-      "title": "Agents' Contracts Q&A",
-      "start": "2027-01-08T09:00:00-06:00",
-      "end": "2027-01-08T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
-    {
       "title": "Weekly Marketing Department Meeting",
       "start": "2027-01-08T09:00:00-06:00",
       "end": "2027-01-08T09:45:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
+    },
+    {
+      "title": "Agents' Contracts Q&A",
+      "start": "2027-01-08T09:00:00-06:00",
+      "end": "2027-01-08T09:30:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": ""
     },
     {
       "title": "eXp Training Calendar",
@@ -439,6 +383,22 @@
       "title": "Ylopo Mastermind: Ylopo AI Radar",
       "start": "2027-01-14T10:00:00-06:00",
       "end": "2027-01-14T11:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-15T09:00:00-06:00",
+      "end": "2027-01-15T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
+    },
+    {
+      "title": "Agents' Contracts Q&A",
+      "start": "2027-01-15T09:00:00-06:00",
+      "end": "2027-01-15T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
