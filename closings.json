@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15T13:23-06:00",
+  "asOf": "2026-12-16T08:32-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -17,7 +17,7 @@
     {
       "address": "211 PERKINS AVENUE, LEAGUE CITY",
       "price": "$99,375",
-      "expectedClose": "12/30",
+      "expectedClose": "12/17",
       "status": "Pending"
     },
     {
@@ -47,7 +47,7 @@
     {
       "address": "2539 Bedrock Lane, Missouri City",
       "price": "$284,990",
-      "expectedClose": "12/17",
+      "expectedClose": "12/22",
       "status": "Pending"
     },
     {
