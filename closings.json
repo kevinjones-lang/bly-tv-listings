@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16T13:26-06:00",
+  "asOf": "2026-12-17T08:24-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -96,6 +96,12 @@
       "address": "19730 TERRACE CLIFF COURT, RICHMOND",
       "price": "$390,000",
       "expectedClose": "12/17",
+      "status": "Pending"
+    },
+    {
+      "address": "5113 Rainflower Circle N, League City",
+      "price": "$360,000",
+      "expectedClose": "1/26",
       "status": "Pending"
     },
     {
