@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17T13:22-06:00",
+  "asOf": "2026-12-18T08:29-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -30,12 +30,6 @@
       "address": "12823 Sandy Hook Drive, Houston",
       "price": "$207,000",
       "expectedClose": "12/18",
-      "status": "Pending"
-    },
-    {
-      "address": "2590 Bering, Houston",
-      "price": "$210,000",
-      "expectedClose": "12/17",
       "status": "Pending"
     },
     {
@@ -123,6 +117,12 @@
       "status": "Pending"
     },
     {
+      "address": "1102 Juniper Canyon Lane, Houston",
+      "price": "$305,000",
+      "expectedClose": "1/20",
+      "status": "Pending"
+    },
+    {
       "address": "7408 Luce Del Porto Way, Texas City (NH)",
       "price": "$232,995",
       "expectedClose": "12/18",
@@ -198,6 +198,12 @@
       "address": "115 BAY STREET N, TEXAS CITY",
       "price": "$60,000",
       "expectedClose": "12/27",
+      "status": "Pending"
+    },
+    {
+      "address": "2425 Lighthouse Hill Drive, League City (NH)",
+      "price": "$294,990",
+      "expectedClose": "12/23",
       "status": "Pending"
     }
   ]
