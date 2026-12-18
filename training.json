@@ -1,24 +1,8 @@
 {
-  "asOf": "2026-12-18T08:28-06:00",
+  "asOf": "2026-12-18T13:25-06:00",
   "calendar": "Bly Team Training",
   "days": 30,
   "events": [
-    {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2026-12-18T09:00:00-06:00",
-      "end": "2026-12-18T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
-      "title": "Agents' Contracts Q&A",
-      "start": "2026-12-18T09:00:00-06:00",
-      "end": "2026-12-18T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
     {
       "title": "eXp - Fast forward",
       "start": "2026-12-21T12:00:00-06:00",
@@ -172,20 +156,20 @@
       "detail": ""
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-01T09:00:00-06:00",
-      "end": "2027-01-01T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
+      "title": "Office closed: New Year's Day",
+      "start": "2027-01-01T00:00:00-06:00",
+      "end": "2027-01-02T00:00:00-06:00",
+      "allDay": true,
+      "where": "",
+      "detail": ""
     },
     {
-      "title": "Agents' Contracts Q&A",
-      "start": "2027-01-01T09:00:00-06:00",
-      "end": "2027-01-01T09:30:00-06:00",
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-04T08:30:00-06:00",
+      "end": "2027-01-04T09:00:00-06:00",
       "allDay": false,
       "where": "Zoom",
-      "detail": ""
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
       "title": "eXp Training Calendar",
@@ -212,6 +196,14 @@
       "detail": ""
     },
     {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-05T08:30:00-06:00",
+      "end": "2027-01-05T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
+    },
+    {
       "title": "eXp Broker Meetings",
       "start": "2027-01-05T09:00:00-06:00",
       "end": "2027-01-05T10:00:00-06:00",
@@ -220,7 +212,7 @@
       "detail": ""
     },
     {
-      "title": "Tuesday Team Meeting - FIRM",
+      "title": "Bly Team Meeting: Zillow Preferred Buyer Program, Email Campaigns and…",
       "start": "2027-01-05T09:15:00-06:00",
       "end": "2027-01-05T11:00:00-06:00",
       "allDay": false,
@@ -244,11 +236,19 @@
       "detail": "First Tuesday of Every Month ⏰1:00 PM Pacific Time / 4:00 PM Eastern Time Third Tuesday of Every Month ⏰1:00 PM Pacific…"
     },
     {
-      "title": "New Agent Training/Role Playing/Flex",
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-06T08:30:00-06:00",
+      "end": "2027-01-06T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
+    },
+    {
+      "title": "New Agent Training: Scripts, Dialogue, Lead Conversion, Client…",
       "start": "2027-01-06T09:15:00-06:00",
       "end": "2027-01-06T11:00:00-06:00",
       "allDay": false,
-      "where": "",
+      "where": "In office",
       "detail": ""
     },
     {
@@ -258,6 +258,14 @@
       "allDay": false,
       "where": "",
       "detail": ""
+    },
+    {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-07T08:30:00-06:00",
+      "end": "2027-01-07T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
       "title": "Agents' Contracts Q&A",
@@ -276,6 +284,14 @@
       "detail": ""
     },
     {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-08T08:30:00-06:00",
+      "end": "2027-01-08T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
+    },
+    {
       "title": "Weekly Marketing Department Meeting",
       "start": "2027-01-08T09:00:00-06:00",
       "end": "2027-01-08T09:45:00-06:00",
@@ -290,6 +306,14 @@
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-11T08:30:00-06:00",
+      "end": "2027-01-11T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
       "title": "eXp Training Calendar",
@@ -316,6 +340,14 @@
       "detail": ""
     },
     {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-12T08:30:00-06:00",
+      "end": "2027-01-12T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
+    },
+    {
       "title": "eXp Broker Meetings",
       "start": "2027-01-12T09:00:00-06:00",
       "end": "2027-01-12T10:00:00-06:00",
@@ -324,7 +356,7 @@
       "detail": ""
     },
     {
-      "title": "Tuesday Team Meeting - FIRM",
+      "title": "Bly Team Meeting: Listing Package + Kevin Training, Buyer…",
       "start": "2027-01-12T09:15:00-06:00",
       "end": "2027-01-12T11:00:00-06:00",
       "allDay": false,
@@ -332,12 +364,28 @@
       "detail": "Listing Presentation Box training."
     },
     {
-      "title": "New Agent Training/Role Playing/Flex",
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-13T08:30:00-06:00",
+      "end": "2027-01-13T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
+    },
+    {
+      "title": "New Agent Training: Scripts, Dialogue, Lead Conversion, Client…",
       "start": "2027-01-13T09:15:00-06:00",
       "end": "2027-01-13T11:00:00-06:00",
       "allDay": false,
-      "where": "",
+      "where": "In office",
       "detail": ""
+    },
+    {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-14T08:30:00-06:00",
+      "end": "2027-01-14T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
       "title": "Agents' Contracts Q&A",
@@ -354,6 +402,14 @@
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Bly Team Agent Stand-Up (Zoom, all agents)",
+      "start": "2027-01-15T08:30:00-06:00",
+      "end": "2027-01-15T09:00:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
       "title": "Weekly Marketing Department Meeting",

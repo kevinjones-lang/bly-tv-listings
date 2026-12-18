@@ -1,7 +1,7 @@
 {
  "title": "December MTD Leaderboard",
  "source": "Follow Up Boss Activity Leaderboard (Everyone, This Month)",
- "asOf": "2026-12-18T08:30:00-06:00",
+ "asOf": "2026-12-18T13:25:00-06:00",
  "agents": [
   {
    "rank": 1,
@@ -20,40 +20,40 @@
   {
    "rank": 2,
    "name": "Meggan Flanagan",
-   "score": 10762,
+   "score": 10872,
    "metrics": {
     "appointments": 11,
-    "conversations": 36,
+    "conversations": 37,
     "callAttempts": 33,
-    "texts": 612,
+    "texts": 617,
     "emails": 43,
     "zillowMessages": 13,
-    "conversationTime": "5 hrs 50m"
+    "conversationTime": "5 hrs 57m"
    }
   },
   {
    "rank": 3,
    "name": "Deborah Bly",
-   "score": 8734,
+   "score": 8848,
    "metrics": {
     "appointments": 6,
-    "conversations": 36,
-    "callAttempts": 41,
-    "texts": 141,
+    "conversations": 37,
+    "callAttempts": 42,
+    "texts": 143,
     "emails": 1442,
     "zillowMessages": 0,
-    "conversationTime": "5 hrs 39m"
+    "conversationTime": "5 hrs 44m"
    }
   },
   {
    "rank": 4,
    "name": "Celia Flores",
-   "score": 7522,
+   "score": 7580,
    "metrics": {
     "appointments": 6,
     "conversations": 31,
     "callAttempts": 34,
-    "texts": 473,
+    "texts": 502,
     "emails": 16,
     "zillowMessages": 24,
     "conversationTime": "3 hrs 12m"
@@ -62,15 +62,15 @@
   {
    "rank": 5,
    "name": "Shanna Ramon",
-   "score": 7292,
+   "score": 7446,
    "metrics": {
     "appointments": 8,
-    "conversations": 19,
-    "callAttempts": 43,
-    "texts": 317,
-    "emails": 253,
+    "conversations": 20,
+    "callAttempts": 46,
+    "texts": 327,
+    "emails": 257,
     "zillowMessages": 15,
-    "conversationTime": "2 hrs 33m"
+    "conversationTime": "2 hrs 44m"
    }
   },
   {
@@ -90,12 +90,12 @@
   {
    "rank": 7,
    "name": "Tannika Phillips-Humphrey",
-   "score": 6435,
+   "score": 6441,
    "metrics": {
     "appointments": 8,
     "conversations": 16,
     "callAttempts": 13,
-    "texts": 277,
+    "texts": 280,
     "emails": 46,
     "zillowMessages": 21,
     "conversationTime": "2 hrs 17m"
@@ -104,13 +104,13 @@
   {
    "rank": 8,
    "name": "Daisia Frank",
-   "score": 6426,
+   "score": 6433,
    "metrics": {
     "appointments": 4,
     "conversations": 6,
     "callAttempts": 20,
     "texts": 1455,
-    "emails": 616,
+    "emails": 623,
     "zillowMessages": 20,
     "conversationTime": "57m 2s"
    }
@@ -118,52 +118,52 @@
   {
    "rank": 9,
    "name": "Jessica Hart",
-   "score": 5877,
+   "score": 6398,
    "metrics": {
-    "appointments": 6,
+    "appointments": 7,
     "conversations": 21,
     "callAttempts": 14,
     "texts": 185,
-    "emails": 27,
-    "zillowMessages": 48,
+    "emails": 28,
+    "zillowMessages": 52,
     "conversationTime": "4 hrs 34m"
    }
   },
   {
    "rank": 10,
    "name": "Sheryl Haag",
-   "score": 4257,
+   "score": 4267,
    "metrics": {
     "appointments": 6,
     "conversations": 8,
-    "callAttempts": 38,
+    "callAttempts": 39,
     "texts": 27,
     "emails": 23,
     "zillowMessages": 0,
-    "conversationTime": "58m 57s"
+    "conversationTime": "1 hr"
    }
   }
  ],
  "totals": {
-  "appointments": 111,
-  "conversations": 336,
-  "callAttempts": 502,
-  "texts": 5375,
-  "emails": 16671,
-  "zillowMessages": 427,
-  "conversationTime": "2 days 1 hr"
+  "appointments": 112,
+  "conversations": 345,
+  "callAttempts": 510,
+  "texts": 5453,
+  "emails": 16697,
+  "zillowMessages": 433,
+  "conversationTime": "2 days 2 hrs"
  },
- "ytdAsOf": "2026-12-18T08:30:00-06:00",
+ "ytdAsOf": "2026-12-18T13:25:00-06:00",
  "ytd": [
   {
    "rank": 1,
    "name": "Meggan Flanagan",
-   "score": 218732,
+   "score": 218842,
    "metrics": {
     "appointments": 232,
-    "conversations": 735,
+    "conversations": 736,
     "callAttempts": 711,
-    "texts": 9443,
+    "texts": 9448,
     "emails": 1401,
     "zillowMessages": 367,
     "conversationTime": "5 days 22 hrs"
@@ -172,12 +172,12 @@
   {
    "rank": 2,
    "name": "Tannika Phillips-Humphrey",
-   "score": 213048,
+   "score": 213054,
    "metrics": {
     "appointments": 268,
     "conversations": 572,
     "callAttempts": 494,
-    "texts": 6865,
+    "texts": 6868,
     "emails": 1363,
     "zillowMessages": 363,
     "conversationTime": "4 days 2 hrs"
@@ -186,12 +186,12 @@
   {
    "rank": 3,
    "name": "Deborah Bly",
-   "score": 185696,
+   "score": 185810,
    "metrics": {
     "appointments": 98,
-    "conversations": 999,
-    "callAttempts": 1103,
-    "texts": 6433,
+    "conversations": 1000,
+    "callAttempts": 1104,
+    "texts": 6435,
     "emails": 12900,
     "zillowMessages": 0,
     "conversationTime": "6 days 7 hrs"
@@ -199,13 +199,13 @@
   }
  ],
  "ytdTotals": {
-  "appointments": 2097,
-  "conversations": 8307,
-  "callAttempts": 12366,
-  "texts": 96922,
-  "emails": 197620,
-  "zillowMessages": 7246,
-  "conversationTime": "51 days 1 hr"
+  "appointments": 2098,
+  "conversations": 8316,
+  "callAttempts": 12374,
+  "texts": 97000,
+  "emails": 197646,
+  "zillowMessages": 7252,
+  "conversationTime": "51 days 2 hrs"
  },
  "dealsAsOf": "2026-12-18T07:09:00-06:00",
  "deals": {
@@ -357,40 +357,40 @@
   {
    "rank": 2,
    "name": "Meggan Flanagan",
-   "score": 10762,
+   "score": 10872,
    "metrics": {
     "appointments": 11,
-    "conversations": 36,
+    "conversations": 37,
     "callAttempts": 33,
-    "texts": 612,
+    "texts": 617,
     "emails": 43,
     "zillowMessages": 13,
-    "conversationTime": "5 hrs 50m"
+    "conversationTime": "5 hrs 57m"
    }
   },
   {
    "rank": 3,
    "name": "Deborah Bly",
-   "score": 8734,
+   "score": 8848,
    "metrics": {
     "appointments": 6,
-    "conversations": 36,
-    "callAttempts": 41,
-    "texts": 141,
+    "conversations": 37,
+    "callAttempts": 42,
+    "texts": 143,
     "emails": 1442,
     "zillowMessages": 0,
-    "conversationTime": "5 hrs 39m"
+    "conversationTime": "5 hrs 44m"
    }
   },
   {
    "rank": 4,
    "name": "Celia Flores",
-   "score": 7522,
+   "score": 7580,
    "metrics": {
     "appointments": 6,
     "conversations": 31,
     "callAttempts": 34,
-    "texts": 473,
+    "texts": 502,
     "emails": 16,
     "zillowMessages": 24,
     "conversationTime": "3 hrs 12m"
@@ -399,15 +399,15 @@
   {
    "rank": 5,
    "name": "Shanna Ramon",
-   "score": 7292,
+   "score": 7446,
    "metrics": {
     "appointments": 8,
-    "conversations": 19,
-    "callAttempts": 43,
-    "texts": 317,
-    "emails": 253,
+    "conversations": 20,
+    "callAttempts": 46,
+    "texts": 327,
+    "emails": 257,
     "zillowMessages": 15,
-    "conversationTime": "2 hrs 33m"
+    "conversationTime": "2 hrs 44m"
    }
   },
   {
@@ -427,12 +427,12 @@
   {
    "rank": 7,
    "name": "Tannika Phillips-Humphrey",
-   "score": 6435,
+   "score": 6441,
    "metrics": {
     "appointments": 8,
     "conversations": 16,
     "callAttempts": 13,
-    "texts": 277,
+    "texts": 280,
     "emails": 46,
     "zillowMessages": 21,
     "conversationTime": "2 hrs 17m"
@@ -441,13 +441,13 @@
   {
    "rank": 8,
    "name": "Daisia Frank",
-   "score": 6426,
+   "score": 6433,
    "metrics": {
     "appointments": 4,
     "conversations": 6,
     "callAttempts": 20,
     "texts": 1455,
-    "emails": 616,
+    "emails": 623,
     "zillowMessages": 20,
     "conversationTime": "57m 2s"
    }
@@ -455,43 +455,43 @@
   {
    "rank": 9,
    "name": "Jessica Hart",
-   "score": 5877,
+   "score": 6398,
    "metrics": {
-    "appointments": 6,
+    "appointments": 7,
     "conversations": 21,
     "callAttempts": 14,
     "texts": 185,
-    "emails": 27,
-    "zillowMessages": 48,
+    "emails": 28,
+    "zillowMessages": 52,
     "conversationTime": "4 hrs 34m"
    }
   },
   {
    "rank": 10,
    "name": "Sheryl Haag",
-   "score": 4257,
+   "score": 4267,
    "metrics": {
     "appointments": 6,
     "conversations": 8,
-    "callAttempts": 38,
+    "callAttempts": 39,
     "texts": 27,
     "emails": 23,
     "zillowMessages": 0,
-    "conversationTime": "58m 57s"
+    "conversationTime": "1 hr"
    }
   },
   {
    "rank": 11,
    "name": "Susan O'Rourke",
-   "score": 4055,
+   "score": 4163,
    "metrics": {
     "appointments": 4,
-    "conversations": 11,
+    "conversations": 12,
     "callAttempts": 17,
-    "texts": 162,
+    "texts": 166,
     "emails": 361,
     "zillowMessages": 20,
-    "conversationTime": "1 hr 32m"
+    "conversationTime": "1 hr 35m"
    }
   },
   {
@@ -525,19 +525,33 @@
   {
    "rank": 14,
    "name": "Monika Kardos",
-   "score": 2688,
+   "score": 2724,
    "metrics": {
     "appointments": 2,
     "conversations": 8,
     "callAttempts": 9,
-    "texts": 278,
+    "texts": 296,
     "emails": 22,
     "zillowMessages": 44,
-    "conversationTime": "32m 35s"
+    "conversationTime": "33m 9s"
    }
   },
   {
    "rank": 15,
+   "name": "Annie Otwell",
+   "score": 2711,
+   "metrics": {
+    "appointments": 5,
+    "conversations": 1,
+    "callAttempts": 2,
+    "texts": 15,
+    "emails": 6,
+    "zillowMessages": 11,
+    "conversationTime": "7m 32s"
+   }
+  },
+  {
+   "rank": 16,
    "name": "Kevin Jones",
    "score": 2665,
    "metrics": {
@@ -551,21 +565,21 @@
    }
   },
   {
-   "rank": 16,
-   "name": "Annie Otwell",
-   "score": 2601,
+   "rank": 17,
+   "name": "Angelina Martinez",
+   "score": 1923,
    "metrics": {
-    "appointments": 5,
-    "conversations": 0,
-    "callAttempts": 1,
-    "texts": 15,
-    "emails": 6,
-    "zillowMessages": 11,
-    "conversationTime": "0m"
+    "appointments": 0,
+    "conversations": 17,
+    "callAttempts": 12,
+    "texts": 49,
+    "emails": 0,
+    "zillowMessages": 1,
+    "conversationTime": "2 hrs 24m"
    }
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "Adriana Sanchez",
    "score": 1880,
    "metrics": {
@@ -579,31 +593,17 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "King Ketchum",
-   "score": 1846,
+   "score": 1848,
    "metrics": {
     "appointments": 1,
     "conversations": 9,
     "callAttempts": 13,
-    "texts": 54,
+    "texts": 55,
     "emails": 3,
     "zillowMessages": 41,
     "conversationTime": "57m 6s"
-   }
-  },
-  {
-   "rank": 19,
-   "name": "Angelina Martinez",
-   "score": 1613,
-   "metrics": {
-    "appointments": 0,
-    "conversations": 14,
-    "callAttempts": 11,
-    "texts": 49,
-    "emails": 0,
-    "zillowMessages": 1,
-    "conversationTime": "2 hrs 9m"
    }
   },
   {
@@ -623,13 +623,13 @@
   {
    "rank": 21,
    "name": "Melinda Suchecki",
-   "score": 1406,
+   "score": 1411,
    "metrics": {
     "appointments": 2,
     "conversations": 2,
     "callAttempts": 9,
-    "texts": 47,
-    "emails": 12,
+    "texts": 49,
+    "emails": 13,
     "zillowMessages": 2,
     "conversationTime": "15m 37s"
    }
@@ -651,13 +651,13 @@
   {
    "rank": 23,
    "name": "Colbert Prince",
-   "score": 1114,
+   "score": 1115,
    "metrics": {
     "appointments": 1,
     "conversations": 4,
     "callAttempts": 15,
     "texts": 28,
-    "emails": 3,
+    "emails": 4,
     "zillowMessages": 1,
     "conversationTime": "52m 12s"
    }
@@ -679,13 +679,13 @@
   {
    "rank": 25,
    "name": "Jason Suchecki",
-   "score": 1070,
+   "score": 1079,
    "metrics": {
     "appointments": 0,
     "conversations": 9,
     "callAttempts": 1,
     "texts": 11,
-    "emails": 138,
+    "emails": 147,
     "zillowMessages": 0,
     "conversationTime": "1 hr 33m"
    }
@@ -701,7 +701,7 @@
     "texts": 49,
     "emails": 55,
     "zillowMessages": 6,
-    "conversationTime": "26m 26s"
+    "conversationTime": "26m 29s"
    }
   },
   {
@@ -790,30 +790,30 @@
   },
   {
    "rank": 33,
-   "name": "Aurea Windsor",
-   "score": 293,
+   "name": "Stephen Barnhill Jr.",
+   "score": 380,
    "metrics": {
     "appointments": 0,
-    "conversations": 2,
-    "callAttempts": 4,
-    "texts": 24,
-    "emails": 5,
+    "conversations": 3,
+    "callAttempts": 2,
+    "texts": 28,
+    "emails": 4,
     "zillowMessages": 0,
-    "conversationTime": "8m 29s"
+    "conversationTime": "15m 22s"
    }
   },
   {
    "rank": 34,
-   "name": "Stephen Barnhill Jr.",
-   "score": 266,
+   "name": "Aurea Windsor",
+   "score": 297,
    "metrics": {
     "appointments": 0,
     "conversations": 2,
-    "callAttempts": 1,
+    "callAttempts": 4,
     "texts": 26,
-    "emails": 4,
+    "emails": 5,
     "zillowMessages": 0,
-    "conversationTime": "9m 46s"
+    "conversationTime": "8m 29s"
    }
   },
   {
@@ -841,7 +841,7 @@
     "texts": 0,
     "emails": 0,
     "zillowMessages": 6,
-    "conversationTime": "21m 25s"
+    "conversationTime": "21m 36s"
    }
   },
   {
@@ -917,13 +917,13 @@
   {
    "rank": 42,
    "name": "Desiree Parra",
-   "score": 79,
+   "score": 80,
    "metrics": {
     "appointments": 0,
     "conversations": 0,
     "callAttempts": 0,
     "texts": 0,
-    "emails": 79,
+    "emails": 80,
     "zillowMessages": 0,
     "conversationTime": "0m"
    }
@@ -973,14 +973,14 @@
   {
    "rank": 46,
    "name": "Terry Keys",
-   "score": 10,
+   "score": 20,
    "metrics": {
     "appointments": 0,
     "conversations": 0,
     "callAttempts": 0,
     "texts": 0,
     "emails": 0,
-    "zillowMessages": 2,
+    "zillowMessages": 4,
     "conversationTime": "0m"
    }
   },
@@ -1001,13 +1001,13 @@
   {
    "rank": 48,
    "name": "Paula Murray",
-   "score": 4,
+   "score": 5,
    "metrics": {
     "appointments": 0,
     "conversations": 0,
     "callAttempts": 0,
     "texts": 0,
-    "emails": 4,
+    "emails": 5,
     "zillowMessages": 0,
     "conversationTime": "0m"
    }
