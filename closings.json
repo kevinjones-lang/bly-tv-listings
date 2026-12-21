@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21T08:28-06:00",
+  "asOf": "2026-12-21T13:19-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -23,7 +23,7 @@
     {
       "address": "2539 Bedrock Lane, Missouri City",
       "price": "$284,990",
-      "expectedClose": "12/22",
+      "expectedClose": "12/29",
       "status": "Pending"
     },
     {
@@ -83,7 +83,7 @@
     {
       "address": "2412 PINEY WOODS DRIVE, PEARLAND",
       "price": "$390,000",
-      "expectedClose": "12/21",
+      "expectedClose": "12/31",
       "status": "Pending"
     },
     {
