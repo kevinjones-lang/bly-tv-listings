@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T13:25-06:00",
+  "asOf": "2026-12-21T08:28-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -15,21 +15,9 @@
       "status": "Pending"
     },
     {
-      "address": "211 PERKINS AVENUE, LEAGUE CITY",
-      "price": "$99,375",
-      "expectedClose": "12/17",
-      "status": "Pending"
-    },
-    {
       "address": "1904 Amy Drive, Baytown",
       "price": "$160,000",
       "expectedClose": "12/28",
-      "status": "Pending"
-    },
-    {
-      "address": "12823 Sandy Hook Drive, Houston",
-      "price": "$207,000",
-      "expectedClose": "12/18",
       "status": "Pending"
     },
     {
@@ -48,12 +36,6 @@
       "address": "25234 Morgan Cemetery Road, Cleveland",
       "price": "$105,000",
       "expectedClose": "12/21",
-      "status": "Pending"
-    },
-    {
-      "address": "312 Thistlewood Court, League City",
-      "price": "$290,000",
-      "expectedClose": "12/18",
       "status": "Pending"
     },
     {
@@ -77,19 +59,13 @@
     {
       "address": "7411 Luce Del Porto Way, Texas City (NH)",
       "price": "$252,995",
-      "expectedClose": "12/18",
+      "expectedClose": "12/21",
       "status": "Pending"
     },
     {
       "address": "21155 Armstrong County Drive, Cypress",
       "price": "$310,000",
       "expectedClose": "12/31",
-      "status": "Pending"
-    },
-    {
-      "address": "19730 TERRACE CLIFF COURT, RICHMOND",
-      "price": "$390,000",
-      "expectedClose": "12/17",
       "status": "Pending"
     },
     {
@@ -162,12 +138,6 @@
       "address": "9122 Alaska Shores Drive, Baytown (NH)",
       "price": "$288,990",
       "expectedClose": "12/23",
-      "status": "Pending"
-    },
-    {
-      "address": "3905 Spring Circle Drive W, Pearland",
-      "price": "$335,000",
-      "expectedClose": "12/18",
       "status": "Pending"
     },
     {
