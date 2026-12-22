@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22T08:26-06:00",
+  "asOf": "2026-12-22T13:19-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -23,7 +23,7 @@
     {
       "address": "2539 Bedrock Lane, Missouri City",
       "price": "$284,990",
-      "expectedClose": "12/29",
+      "expectedClose": "12/30",
       "status": "Pending"
     },
     {
@@ -54,12 +54,6 @@
       "address": "222 ASHLEY WAY, ALVIN",
       "price": "$283,000",
       "expectedClose": "12/30",
-      "status": "Pending"
-    },
-    {
-      "address": "7411 Luce Del Porto Way, Texas City (NH)",
-      "price": "$252,995",
-      "expectedClose": "12/21",
       "status": "Pending"
     },
     {
