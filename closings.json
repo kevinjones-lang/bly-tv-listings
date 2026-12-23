@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23T08:27-06:00",
+  "asOf": "2026-12-23T13:19-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -36,12 +36,6 @@
       "address": "25234 Morgan Cemetery Road, Cleveland",
       "price": "$105,000",
       "expectedClose": "1/4",
-      "status": "Pending"
-    },
-    {
-      "address": "7600 Emmett F Lowry Expressway #806, Texas City",
-      "price": "$108,000",
-      "expectedClose": "12/22",
       "status": "Pending"
     },
     {
@@ -120,6 +114,12 @@
       "address": "3535 Nasa Rd 1 #59, Seabrook",
       "price": "$72,000",
       "expectedClose": "1/5",
+      "status": "Pending"
+    },
+    {
+      "address": "915 WHELTON DRIVE, PASADENA",
+      "price": "$120,000",
+      "expectedClose": "1/11",
       "status": "Pending"
     },
     {
