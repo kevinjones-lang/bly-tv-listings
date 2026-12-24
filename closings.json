@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23T13:19-06:00",
+  "asOf": "2026-12-24T08:26-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -63,6 +63,42 @@
       "status": "Pending"
     },
     {
+      "address": "10826 Poolman Place, Richmond",
+      "price": "$530,000",
+      "expectedClose": "12/31",
+      "status": "Pending"
+    },
+    {
+      "address": "4907 Autumn Hills Trail, Pearland",
+      "price": "$370,000",
+      "expectedClose": "1/5",
+      "status": "Pending"
+    },
+    {
+      "address": "2316 Acacia Street, League City",
+      "price": "$295,000",
+      "expectedClose": "1/11",
+      "status": "Pending"
+    },
+    {
+      "address": "1719 STONE STREET, BEDIAS",
+      "price": "$90,000",
+      "expectedClose": "12/22",
+      "status": "Pending"
+    },
+    {
+      "address": "115 BAY STREET N, TEXAS CITY",
+      "price": "$60,000",
+      "expectedClose": "12/27",
+      "status": "Pending"
+    },
+    {
+      "address": "2425 Lighthouse Hill Drive, League City (NH)",
+      "price": "$294,990",
+      "expectedClose": "12/23",
+      "status": "Pending"
+    },
+    {
       "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
       "price": "$675,000",
       "expectedClose": "1/5",
@@ -123,44 +159,14 @@
       "status": "Pending"
     },
     {
+      "address": "4018 Wuthering Heights Drive, Houston",
+      "price": "$199,000",
+      "expectedClose": "1/14",
+      "status": "Pending"
+    },
+    {
       "address": "9122 Alaska Shores Drive, Baytown (NH)",
       "price": "$288,990",
-      "expectedClose": "12/23",
-      "status": "Pending"
-    },
-    {
-      "address": "10826 Poolman Place, Richmond",
-      "price": "$530,000",
-      "expectedClose": "12/31",
-      "status": "Pending"
-    },
-    {
-      "address": "4907 Autumn Hills Trail, Pearland",
-      "price": "$370,000",
-      "expectedClose": "1/5",
-      "status": "Pending"
-    },
-    {
-      "address": "2316 Acacia Street, League City",
-      "price": "$295,000",
-      "expectedClose": "1/11",
-      "status": "Pending"
-    },
-    {
-      "address": "1719 STONE STREET, BEDIAS",
-      "price": "$90,000",
-      "expectedClose": "12/22",
-      "status": "Pending"
-    },
-    {
-      "address": "115 BAY STREET N, TEXAS CITY",
-      "price": "$60,000",
-      "expectedClose": "12/27",
-      "status": "Pending"
-    },
-    {
-      "address": "2425 Lighthouse Hill Drive, League City (NH)",
-      "price": "$294,990",
       "expectedClose": "12/23",
       "status": "Pending"
     }
