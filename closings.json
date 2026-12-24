@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24T08:26-06:00",
+  "asOf": "2026-12-24T13:24-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -83,7 +83,7 @@
     {
       "address": "1719 STONE STREET, BEDIAS",
       "price": "$90,000",
-      "expectedClose": "12/22",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {
@@ -125,7 +125,7 @@
     {
       "address": "7408 Luce Del Porto Way, Texas City (NH)",
       "price": "$232,995",
-      "expectedClose": "12/18",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {
@@ -167,7 +167,7 @@
     {
       "address": "9122 Alaska Shores Drive, Baytown (NH)",
       "price": "$288,990",
-      "expectedClose": "12/23",
+      "expectedClose": "12/29",
       "status": "Pending"
     }
   ]
