@@ -1,24 +1,8 @@
 {
-  "asOf": "2026-12-25T08:24-06:00",
+  "asOf": "2026-12-25T13:22-06:00",
   "calendar": "Bly Team Training",
   "days": 30,
   "events": [
-    {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2026-12-25T09:00:00-06:00",
-      "end": "2026-12-25T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
-      "title": "Agents' Contracts Q&A",
-      "start": "2026-12-25T09:00:00-06:00",
-      "end": "2026-12-25T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
     {
       "title": "eXp Training Calendar",
       "start": "2026-12-28T08:30:00-06:00",
@@ -252,20 +236,20 @@
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-08T09:00:00-06:00",
-      "end": "2027-01-08T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
       "start": "2027-01-08T09:00:00-06:00",
       "end": "2027-01-08T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-08T09:00:00-06:00",
+      "end": "2027-01-08T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     },
     {
       "title": "eXp Training Calendar",
@@ -372,20 +356,20 @@
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-15T09:00:00-06:00",
-      "end": "2027-01-15T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
       "start": "2027-01-15T09:00:00-06:00",
       "end": "2027-01-15T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-15T09:00:00-06:00",
+      "end": "2027-01-15T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     },
     {
       "title": "Office closed: Birthday of Martin Luther King, Jr.",
@@ -508,20 +492,20 @@
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-22T09:00:00-06:00",
-      "end": "2027-01-22T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
       "start": "2027-01-22T09:00:00-06:00",
       "end": "2027-01-22T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-22T09:00:00-06:00",
+      "end": "2027-01-22T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     }
   ]
 }
