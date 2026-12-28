@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28T08:37-06:00",
+  "asOf": "2026-12-28T13:22-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -89,13 +89,13 @@
     {
       "address": "115 BAY STREET N, TEXAS CITY",
       "price": "$60,000",
-      "expectedClose": "12/27",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {
       "address": "2425 Lighthouse Hill Drive, League City (NH)",
       "price": "$294,990",
-      "expectedClose": "12/23",
+      "expectedClose": "12/28",
       "status": "Pending"
     },
     {

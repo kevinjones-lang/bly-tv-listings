@@ -1,24 +1,8 @@
 {
-  "asOf": "2026-12-28T08:33-06:00",
+  "asOf": "2026-12-28T13:22-06:00",
   "calendar": "Bly Team Training",
   "days": 30,
   "events": [
-    {
-      "title": "eXp Training Calendar",
-      "start": "2026-12-28T08:30:00-06:00",
-      "end": "2026-12-28T09:30:00-06:00",
-      "allDay": false,
-      "where": "Google Meet",
-      "detail": "Do you have an extra time? Check out these eXp Trainings about systems and processes on this calendar link: Join with…"
-    },
-    {
-      "title": "Agents' Contracts Q&A",
-      "start": "2026-12-28T09:00:00-06:00",
-      "end": "2026-12-28T09:30:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": ""
-    },
     {
       "title": "eXp - Fast forward",
       "start": "2026-12-28T12:00:00-06:00",
@@ -236,20 +220,20 @@
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-08T09:00:00-06:00",
-      "end": "2027-01-08T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
       "start": "2027-01-08T09:00:00-06:00",
       "end": "2027-01-08T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-08T09:00:00-06:00",
+      "end": "2027-01-08T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     },
     {
       "title": "eXp Training Calendar",
@@ -356,20 +340,20 @@
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-15T09:00:00-06:00",
-      "end": "2027-01-15T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
       "start": "2027-01-15T09:00:00-06:00",
       "end": "2027-01-15T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-15T09:00:00-06:00",
+      "end": "2027-01-15T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     },
     {
       "title": "Office closed: Birthday of Martin Luther King, Jr.",
@@ -492,20 +476,20 @@
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
     },
     {
-      "title": "Weekly Marketing Department Meeting",
-      "start": "2027-01-22T09:00:00-06:00",
-      "end": "2027-01-22T09:45:00-06:00",
-      "allDay": false,
-      "where": "Zoom",
-      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
-    },
-    {
       "title": "Agents' Contracts Q&A",
       "start": "2027-01-22T09:00:00-06:00",
       "end": "2027-01-22T09:30:00-06:00",
       "allDay": false,
       "where": "Zoom",
       "detail": ""
+    },
+    {
+      "title": "Weekly Marketing Department Meeting",
+      "start": "2027-01-22T09:00:00-06:00",
+      "end": "2027-01-22T09:45:00-06:00",
+      "allDay": false,
+      "where": "Zoom",
+      "detail": "Weekly Marketing Department Meeting – The Bly Team This weekly meeting brings together the Bly Team Marketing…"
     },
     {
       "title": "eXp Training Calendar",
@@ -570,6 +554,14 @@
       "allDay": false,
       "where": "Zoom",
       "detail": "Standing 30-minute group coaching stand-up, open to all agents."
+    },
+    {
+      "title": "New Agent Training: Scripts, Dialogue, Lead Conversion, Client…",
+      "start": "2027-01-27T09:15:00-06:00",
+      "end": "2027-01-27T11:00:00-06:00",
+      "allDay": false,
+      "where": "In office",
+      "detail": ""
     }
   ]
 }
