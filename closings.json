@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28T13:22-06:00",
+  "asOf": "2026-12-29T08:24-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -15,9 +15,9 @@
       "status": "Pending"
     },
     {
-      "address": "1904 Amy Drive, Baytown",
-      "price": "$160,000",
-      "expectedClose": "12/28",
+      "address": "514 E Meyer Road, Seabrook",
+      "price": "$670,000",
+      "expectedClose": "1/26",
       "status": "Pending"
     },
     {
@@ -102,6 +102,12 @@
       "address": "205 DEL MONTE DRIVE, FRIENDSWOOD",
       "price": "$670,000",
       "expectedClose": "1/5",
+      "status": "Pending"
+    },
+    {
+      "address": "6907 DIAMONDLEAF COURT, MISSOURI CITY",
+      "price": "$1,055,000",
+      "expectedClose": "1/22",
       "status": "Pending"
     },
     {
