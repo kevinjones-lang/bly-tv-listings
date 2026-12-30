@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T08:27-06:00",
+  "asOf": "2026-12-30T13:22-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -29,7 +29,7 @@
     {
       "address": "1101 S DORIS STREET, DEER PARK",
       "price": "$267,500",
-      "expectedClose": "12/30",
+      "expectedClose": "12/31",
       "status": "Pending"
     },
     {
@@ -42,12 +42,6 @@
       "address": "1749 Stargrass Lane, Alvin ( NH)",
       "price": "$328,990",
       "expectedClose": "12/31",
-      "status": "Pending"
-    },
-    {
-      "address": "222 ASHLEY WAY, ALVIN",
-      "price": "$283,000",
-      "expectedClose": "12/30",
       "status": "Pending"
     },
     {
@@ -174,12 +168,6 @@
       "address": "4018 Wuthering Heights Drive, Houston",
       "price": "$199,000",
       "expectedClose": "1/14",
-      "status": "Pending"
-    },
-    {
-      "address": "9122 Alaska Shores Drive, Baytown (NH)",
-      "price": "$288,990",
-      "expectedClose": "12/29",
       "status": "Pending"
     }
   ]
