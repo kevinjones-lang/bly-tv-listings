@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29T13:22-06:00",
+  "asOf": "2026-12-30T08:27-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -23,7 +23,7 @@
     {
       "address": "2539 Bedrock Lane, Missouri City",
       "price": "$284,990",
-      "expectedClose": "12/30",
+      "expectedClose": "1/11",
       "status": "Pending"
     },
     {
