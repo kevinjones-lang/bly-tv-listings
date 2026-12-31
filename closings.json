@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T13:22-06:00",
+  "asOf": "2026-12-31T08:23-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -51,12 +51,6 @@
       "status": "Pending"
     },
     {
-      "address": "21155 Armstrong County Drive, Cypress",
-      "price": "$310,000",
-      "expectedClose": "12/31",
-      "status": "Pending"
-    },
-    {
       "address": "5113 Rainflower Circle N, League City",
       "price": "$360,000",
       "expectedClose": "1/26",
@@ -83,19 +77,25 @@
     {
       "address": "1719 STONE STREET, BEDIAS",
       "price": "$90,000",
-      "expectedClose": "12/28",
+      "expectedClose": "extended",
       "status": "Pending"
     },
     {
       "address": "115 BAY STREET N, TEXAS CITY",
       "price": "$60,000",
-      "expectedClose": "12/28",
+      "expectedClose": "extended",
       "status": "Pending"
     },
     {
       "address": "2425 Lighthouse Hill Drive, League City (NH)",
       "price": "$294,990",
-      "expectedClose": "12/28",
+      "expectedClose": "extended",
+      "status": "Pending"
+    },
+    {
+      "address": "1313 Bowen Drive, League City",
+      "price": "$415,000",
+      "expectedClose": "1/29",
       "status": "Pending"
     },
     {
@@ -131,7 +131,7 @@
     {
       "address": "7408 Luce Del Porto Way, Texas City (NH)",
       "price": "$232,995",
-      "expectedClose": "12/28",
+      "expectedClose": "extended",
       "status": "Pending"
     },
     {
@@ -149,7 +149,7 @@
     {
       "address": "3 S ERIK DRIVE, ANGLETON",
       "price": "$249,500",
-      "expectedClose": "12/29",
+      "expectedClose": "12/31",
       "status": "Pending"
     },
     {

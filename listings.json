@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T13:22-06:00",
+  "asOf": "2026-12-31T08:23-06:00",
   "source": "Closings Board sheet, Listings tab",
   "leaseAsOf": null,
   "leaseSource": null,
@@ -343,23 +343,6 @@
       "photoSource": null,
       "photo": null,
       "agent": "Susan"
-    },
-    {
-      "id": "1313-bowen-drive-league-city",
-      "street": "1313 Bowen Drive",
-      "city": "League City",
-      "price": "$415,000",
-      "status": "Active",
-      "type": "",
-      "beds": 4,
-      "fullBaths": 3,
-      "halfBaths": null,
-      "sqft": 2196,
-      "lot": null,
-      "url": "",
-      "photoSource": null,
-      "photo": null,
-      "agent": "Julia B"
     },
     {
       "id": "2336-fairwind-road-houston",
