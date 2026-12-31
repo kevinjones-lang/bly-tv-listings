@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T08:23-06:00",
+  "asOf": "2026-12-31T13:22-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -24,12 +24,6 @@
       "address": "2539 Bedrock Lane, Missouri City",
       "price": "$284,990",
       "expectedClose": "1/11",
-      "status": "Pending"
-    },
-    {
-      "address": "1101 S DORIS STREET, DEER PARK",
-      "price": "$267,500",
-      "expectedClose": "12/31",
       "status": "Pending"
     },
     {
