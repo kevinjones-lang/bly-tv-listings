@@ -363,14 +363,21 @@ let cycling=false;async function cycle(){if(cycling)return;cycling=true;try{awai
 function dealsRank(mode){const rows=(lbD&&lbD.deals&&Array.isArray(lbD.deals.ytd)?lbD.deals.ytd:[]).filter(a=>isAgent(a)&&!(lbD.deals.exclude||[]).map(x=>x.toLowerCase()).includes(String(a.name).toLowerCase()));
  const s=rows.slice().sort(mode?(a,b)=>b.closed-a.closed||b.volume-a.volume:(a,b)=>b.volume-a.volume||b.closed-a.closed);return s.slice(0,3).map((a,k)=>({...a,rank:k+1}))}
 const vtxt=a=>a.volumeText||('$'+(a.volume/1e6).toFixed(1)+'M');
+function dealsLabel(){const s=lbD&&lbD.dealsAsOf;if(!s)return 'YTD';
+ const v=String(s),dateOnly=/^(\d{4})-\d{2}-\d{2}$/.exec(v),dt=new Date(v);
+ const year=d=>+d.toLocaleString('en-US',{timeZone:'America/Chicago',year:'numeric'});
+ const dealsYear=dateOnly?+dateOnly[1]:isNaN(dt)?(/^[0-9]{4}/.test(v)?+v.slice(0,4):NaN):year(dt);
+ const currentYear=year(new Date());
+ return dealsYear<currentYear?String(dealsYear):'YTD'}
+function dealsTitle(){return 'Top 3 '+dealsLabel()+(ytdMode?' Closings':' Sales Volume')}
 function drawYTD(){const el=document.getElementById('ytdb');const d=lbD&&lbD.deals&&lbD.deals.ytd&&lbD.deals.ytd.length;
- document.getElementById('ytda').textContent=d&&lbD.dealsAsOf?'Closed deals \u00b7 as of '+lbAsOf(lbD.dealsAsOf):'';
+ document.getElementById('ytda').textContent=d&&lbD.dealsAsOf?(dealsLabel()==='YTD'?'Closed deals':dealsLabel()+' closed deals')+' \u00b7 as of '+lbAsOf(lbD.dealsAsOf):'';
  if(!d){ytdKey='';el.innerHTML='<div class="ywait">YTD standings loading</div>';return}
  const key=JSON.stringify(lbD.deals);if(key!==ytdKey){ytdKey=key;
   const pane=(mode)=>`<div class="ypane${mode===ytdMode?' on':''}" data-mode="${mode}"><div class="y3">${dealsRank(mode).map(a=>`<div class="yc r${a.rank}"><div class="yn">${esc(a.name)}</div>${head(a,1)}<div class="yt"><div class="yv">${mode?fmtN(a.closed):esc(vtxt(a))}</div><div class="yl">${mode?'closings':'sales volume'}</div><div class="ysub">${mode?esc(vtxt(a))+' volume':fmtN(a.closed)+' closings'}</div>${a.dealAvgText?'<div class="ysub">'+esc(a.dealAvgText)+' avg deal</div>':''}</div></div>`).join('')}</div></div>`;
   el.innerHTML=pane(0)+pane(1)}
- document.getElementById('ytdh').textContent=ytdMode?'Top 3 YTD Closings':'Top 3 YTD Sales Volume'}
-function ytdFlip(){ytdMode^=1;document.querySelectorAll('.ypane').forEach(p=>p.classList.toggle('on',+p.dataset.mode===ytdMode));const h=document.getElementById('ytdh');h.classList.add('fade');setTimeout(()=>{h.textContent=ytdMode?'Top 3 YTD Closings':'Top 3 YTD Sales Volume';h.classList.remove('fade')},500)}
+ document.getElementById('ytdh').textContent=dealsTitle()}
+function ytdFlip(){ytdMode^=1;document.querySelectorAll('.ypane').forEach(p=>p.classList.toggle('on',+p.dataset.mode===ytdMode));const h=document.getElementById('ytdh');h.classList.add('fade');setTimeout(()=>{h.textContent=dealsTitle();h.classList.remove('fade')},500)}
 function clock(){document.getElementById('clk').textContent=new Date().toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'})}
 
 // ---- News ticker (market.json + training.json) ----
