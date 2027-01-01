@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T08:32-06:00",
+  "asOf": "2027-01-01T13:24-06:00",
   "source": "Closings Board sheet, Listings tab",
   "leaseAsOf": null,
   "leaseSource": null,
@@ -83,23 +83,6 @@
       "fullBaths": 4,
       "halfBaths": 1,
       "sqft": 4728,
-      "lot": null,
-      "url": "",
-      "photoSource": null,
-      "photo": null,
-      "agent": "Abbie"
-    },
-    {
-      "id": "202-meadowlawn-street-shoreacres",
-      "street": "202 Meadowlawn Street",
-      "city": "Shoreacres",
-      "price": "$395,000",
-      "status": "Active",
-      "type": "",
-      "beds": 3,
-      "fullBaths": 2,
-      "halfBaths": 1,
-      "sqft": 2354,
       "lot": null,
       "url": "",
       "photoSource": null,
@@ -294,6 +277,23 @@
       "agent": "Meggan"
     },
     {
+      "id": "204-valmar-street-kemah",
+      "street": "204 Valmar Street",
+      "city": "Kemah",
+      "price": "$485,000",
+      "status": "Active",
+      "type": "",
+      "beds": 4,
+      "fullBaths": 2,
+      "halfBaths": 1,
+      "sqft": 2820,
+      "lot": null,
+      "url": "",
+      "photoSource": null,
+      "photo": null,
+      "agent": "Meggan"
+    },
+    {
       "id": "332-n-7th-street-la-porte",
       "street": "332 N 7th Street",
       "city": "La Porte",
@@ -377,23 +377,6 @@
       "photoSource": null,
       "photo": null,
       "agent": "Celia"
-    },
-    {
-      "id": "8423-venus-st-houston",
-      "street": "8423 Venus St",
-      "city": "Houston",
-      "price": "$52,000",
-      "status": "Active",
-      "type": "Lot",
-      "beds": null,
-      "fullBaths": null,
-      "halfBaths": null,
-      "sqft": null,
-      "lot": "0.1263 Acres",
-      "url": "",
-      "photoSource": null,
-      "photo": null,
-      "agent": "Lindsey"
     },
     {
       "id": "16610-jolly-roger-road-jamaica-beach",

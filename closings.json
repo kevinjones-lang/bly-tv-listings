@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T08:32-06:00",
+  "asOf": "2027-01-01T13:24-06:00",
   "source": "Closings Board sheet, Closings tab",
   "closings": [
     {
@@ -77,13 +77,13 @@
     {
       "address": "115 BAY STREET N, TEXAS CITY",
       "price": "$60,000",
-      "expectedClose": "extended",
+      "expectedClose": "1/8",
       "status": "Pending"
     },
     {
       "address": "2425 Lighthouse Hill Drive, League City (NH)",
       "price": "$294,990",
-      "expectedClose": "extended",
+      "expectedClose": "1/8",
       "status": "Pending"
     },
     {
@@ -125,19 +125,13 @@
     {
       "address": "7408 Luce Del Porto Way, Texas City (NH)",
       "price": "$232,995",
-      "expectedClose": "extended",
+      "expectedClose": "1/4",
       "status": "Pending"
     },
     {
       "address": "3229 Calm Prairie Lane, League City (NH)",
       "price": "$513,450",
-      "expectedClose": "12/31",
-      "status": "Pending"
-    },
-    {
-      "address": "10011 SHELL ROCK ROAD, LA PORTE",
-      "price": "$270,000",
-      "expectedClose": "12/30",
+      "expectedClose": "1/15",
       "status": "Pending"
     },
     {
